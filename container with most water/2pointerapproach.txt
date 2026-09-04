@@ -1,0 +1,6 @@
+optimal approach to solving these types of questions
+
+2 pointer approach
+where we run two pointers on the array
+first pointer and second pointer find the heights 
+the lowest height one aka the one which determines the height that variable is then changed , if the pointer with the smallest variable is starting from 0 then it gets changed to lp++ and if its from the back then --
